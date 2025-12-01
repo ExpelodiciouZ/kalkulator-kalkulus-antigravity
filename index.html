@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Kalkulus - Universitas Dian Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Import Math.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.js"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Kalkulator Kalkulus</h1>
+            <p class="subtitle">Universitas Dian Nusantara</p>
+        </header>
+
+        <main class="calculator-card">
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="derivative">Turunan</button>
+                <button class="tab-btn" data-tab="integral">Integral</button>
+                <button class="tab-btn" data-tab="power">Perpangkatan</button>
+            </div>
+
+            <div class="calculator-content">
+                <!-- Derivative Section -->
+                <div id="derivative" class="tab-content active">
+                    <div class="input-group">
+                        <label for="deriv-expression">Fungsi f(x)</label>
+                        <input type="text" id="deriv-expression" placeholder="Contoh: x^2 + 2*x">
+                    </div>
+                    <div class="input-group">
+                        <label for="deriv-variable">Variabel</label>
+                        <input type="text" id="deriv-variable" value="x" placeholder="x">
+                    </div>
+                    <button id="btn-deriv" class="action-btn">Hitung Turunan</button>
+                </div>
+
+                <!-- Integral Section -->
+                <div id="integral" class="tab-content">
+                    <div class="alert-info">
+                        <small>Catatan: Menghitung Integral Tentu (Numerik)</small>
+                    </div>
+                    <div class="input-group">
+                        <label for="int-expression">Fungsi f(x)</label>
+                        <input type="text" id="int-expression" placeholder="Contoh: x^2">
+                    </div>
+                    <div class="input-group-row">
+                        <div class="input-group">
+                            <label for="int-start">Batas Bawah (a)</label>
+                            <input type="number" id="int-start" placeholder="0">
+                        </div>
+                        <div class="input-group">
+                            <label for="int-end">Batas Atas (b)</label>
+                            <input type="number" id="int-end" placeholder="1">
+                        </div>
+                    </div>
+                    <button id="btn-int" class="action-btn">Hitung Integral</button>
+                </div>
+
+                <!-- Power Section -->
+                <div id="power" class="tab-content">
+                    <div class="input-group-row">
+                        <div class="input-group">
+                            <label for="pow-base">Basis</label>
+                            <input type="number" id="pow-base" placeholder="2">
+                        </div>
+                        <div class="input-group">
+                            <label for="pow-exponent">Pangkat</label>
+                            <input type="number" id="pow-exponent" placeholder="3">
+                        </div>
+                    </div>
+                    <button id="btn-pow" class="action-btn">Hitung Pangkat</button>
+                </div>
+
+                <div id="loading" class="loading-overlay">
+                    <div class="spinner"></div>
+                </div>
+
+                <div id="steps-container" class="steps-container">
+                    <!-- Steps will be injected here -->
+                </div>
+
+                <div class="result-section">
+                    <h2>Hasil:</h2>
+                    <div id="result-display" class="result-box">...</div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="profile-card">
+                <h3>Identitas Mahasiswa</h3>
+                <p><strong>Nama:</strong> Jeffry</p>
+                <p><strong>NIM:</strong> 411232050</p>
+                <p><strong>Prodi:</strong> Teknik Informatika</p>
+                <p><strong>Fakultas:</strong> Teknik & Informatika</p>
+                <p><strong>Universitas:</strong> Universitas Dian Nusantara</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
